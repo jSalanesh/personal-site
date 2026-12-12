@@ -3,69 +3,144 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Joe Sala — Home</title>
-    <link rel="shortcut icon" href="pics/logo.png" type="image/x-icon">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Joseph Sala — Virtual Assistant &amp; Practical Automation</title>
+    <meta name="description" content="Virtual assistant with two years of automotive operations experience, building skills in Python and automation. Get support with scheduling, follow-ups, and organized business data.">
+    <meta name="theme-color" content="#f7f8fa">
+    <meta property="og:title" content="Joseph Sala — Virtual Assistant &amp; Practical Automation">
+    <meta property="og:description" content="Hands-on operations experience. A practical approach to automation. Let's make your day-to-day work run a little smoother.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jpsala.com/">
+    <meta property="og:image" content="https://jpsala.com/personal-pics/primary_profile_unedited.jpg">
+    <link rel="canonical" href="https://jpsala.com/">
+    <link rel="icon" href="pics/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js" defer></script>
 </head>
 <body>
-    <nav class="navbar navbar-expand-md navbar-dark bg-success fixed-top shadow-sm">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">
-                <img src="pics/logo.png" alt="Logo">
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="mainNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">js</span><span>Joseph Sala.</span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button>
+            <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">My work</a>
+                <a class="nav-contact" href="contact.html">Let's talk <span aria-hidden="true">↗</span></a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="container hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow">Virtual assistant · Automation-minded</p>
+                <h1 id="hero-title">Less busywork.<br><em>More room to grow.</em></h1>
+                <p class="hero-description">Hi, I'm Joseph. I help keep the day-to-day organized, so you can focus on what comes next. <strong>Two years of hands-on VA experience</strong>—and a growing toolkit in Python and automation.</p>
+                <div class="button-row">
+                    <a class="button" href="contact.html">Let's work together <span aria-hidden="true">↗</span></a>
+                    <a class="text-link" href="portfolio.html">Explore my work <span aria-hidden="true">→</span></a>
+                </div>
+                <p class="hero-note"><span class="status-dot" aria-hidden="true"></span> Let's discuss your next VA or operations role.</p>
+            </div>
+            <figure class="portrait-wrap">
+                <div class="portrait-topline" aria-hidden="true"><span>JOSEPH SALA / VIRTUAL ASSISTANT</span><span>01 — PROFILE</span></div>
+                <img class="portrait" src="personal-pics/primary_profile_unedited.jpg" alt="Joseph Sala, smiling in a plaid shirt" width="1280" height="720" fetchpriority="high">
+                <div class="experience-note"><strong>2</strong><span>years in virtual<br>assistance &amp; operations</span></div>
+                <figcaption class="portrait-caption"><div><strong>Joseph Sala</strong><small>Your next extra pair of hands.</small></div><span aria-hidden="true">↗</span></figcaption>
+            </figure>
+        </section>
+
+        <div class="container proof-strip" aria-label="Experience and skills">
+            <div class="proof-item"><span aria-hidden="true">↗</span> Real-world operations experience</div>
+            <div class="proof-item"><span aria-hidden="true">▦</span> Organized, detail-focused support</div>
+            <div class="proof-item"><span aria-hidden="true">⌘</span> Building with Python &amp; automation</div>
+        </div>
+
+        <section class="container section" aria-labelledby="services-title">
+            <div class="section-header">
+                <div><p class="eyebrow">How I can help</p><h2 id="services-title">Support for the work<br>behind <em>your work.</em></h2></div>
+                <a class="text-link" href="services.html">Explore services <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-symbol"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="7" width="22" height="21" rx="2"/><path d="M10 4v6m12-6v6M5 14h22m-16 5h3m4 0h3m-10 5h3"/></svg><span>01 / ORGANIZE</span></div>
+                    <h3>Day-to-day assistance</h3>
+                    <p>Keep appointments on track, coordinate the details, and follow up with the people your business depends on.</p>
+                    <div class="mini-tags"><span>Scheduling</span><span>Follow-ups</span></div>
+                </article>
+                <article class="service-card">
+                    <div class="service-symbol"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="5" width="22" height="23" rx="2"/><path d="M5 12h22M13 12v16m-8-8h22M10 8h1m3 0h1"/></svg><span>02 / KEEP TRACK</span></div>
+                    <h3>Operations &amp; spreadsheets</h3>
+                    <p>Bring order to business information, from inventory records to supplier coordination and ongoing requests.</p>
+                    <div class="mini-tags"><span>Google Sheets</span><span>Data organization</span></div>
+                </article>
+                <article class="service-card">
+                    <div class="service-symbol"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m12 9-7 7 7 7m8-14 7 7-7 7m-2-18-4 22"/></svg><span>03 / SIMPLIFY</span></div>
+                    <h3>Small tools, useful changes</h3>
+                    <p>Developing Python skills to tackle repetitive tasks. Let's explore a small, clearly scoped improvement to your workflow.</p>
+                    <div class="mini-tags"><span>Python</span><span>Growing skill set</span></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="tinted-section section" aria-labelledby="work-title">
+            <div class="container">
+                <div class="section-header">
+                    <div><p class="eyebrow">Learning by building</p><h2 id="work-title">Curiosity, <em>put to work.</em></h2></div>
+                    <a class="text-link" href="portfolio.html">See the portfolio <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="work-grid">
+                    <article class="work-card">
+                        <div class="project-visual helper-demo" role="img" aria-label="Concept illustration of Workhelper: organizing customer, parts, and warranty call notes">
+                            <span class="visual-label">Project illustration</span>
+                            <div class="helper-sheet" aria-hidden="true"><span>WORKHELPER / VA TOOLKIT</span><strong>A little more organized.</strong><div class="helper-fields"><span>Customer</span><span>Parts</span><span>Warranty</span></div><div class="helper-rule"></div><small>Call details → Structured notes</small></div>
+                        </div>
+                        <div class="work-meta"><span>Python · Flask · VA workflows</span><span>Personal prototype</span></div>
+                        <h3>Workhelper</h3>
+                        <p>A toolkit built around VA work: customer call details, parts inquiries, and warranty notes brought into a structured format.</p>
+                        <a class="text-link" href="https://github.com/jSalanesh/workhelper">View the code <span aria-hidden="true">↗</span></a>
+                    </article>
+                    <article class="work-card">
+                        <div class="project-visual image-visual"><span class="visual-label">Project screenshot</span><img src="proj-pics/photo_manipulator.png" alt="Photo Manipulator project showing a transformed landscape image in the code editor" width="1152" height="939" loading="lazy"></div>
+                        <div class="work-meta"><span>Python · Image processing</span><span>Personal project</span></div>
+                        <h3>Photo Manipulator</h3>
+                        <p>A Python tool that takes an input image and generates a transformed output. A hands-on exploration of doing image edits with code.</p>
+                        <a class="text-link" href="https://github.com/jSalanesh/photo_manipulator">View the code <span aria-hidden="true">↗</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="container section about-preview" aria-labelledby="about-title">
+            <div>
+                <p class="eyebrow">A little about me</p>
+                <h2 id="about-title">An operations background.<br><em>A builder's mindset.</em></h2>
+                <p class="section-intro">I spent two years supporting an automotive repair shop—ordering parts, scheduling customers, following up on warranty claims, and tracking inventory. Now I'm bringing that practical experience into my next chapter, while learning how to make repetitive work simpler with code.</p>
+                <a class="text-link" href="about.html">More about my journey <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="experience-card">
+                <span class="card-kicker">Where my experience started</span>
+                <h3>Virtual Assistant</h3>
+                <p>AAMCO transmission repair shop · 2 years</p>
+                <ul class="check-list">
+                    <li>Customer appointments &amp; coordination</li>
+                    <li>Parts ordering &amp; supplier communication</li>
+                    <li>Warranty claims &amp; follow-ups</li>
+                    <li>Inventory tracking in Google Sheets</li>
                 </ul>
             </div>
-        </div>
-    </nav>
+        </section>
 
-    <section class="hero-section d-flex align-items-center">
-        <div class="container">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-6">
-                    <span class="badge bg-success bg-opacity-10 mb-3 px-3 py-2">Software Developer</span>
-                    <h1 class="display-4 fw-bold mb-3">Hi, I'm <span class="text-success">Joseph Sala</span></h1>
-                    <p class="lead text-secondary mb-4">
-                        A passionate software developer who loves building practical tools that solve real-world problems.
-                        Specializing in Python, automation, and GUI applications.
-                    </p>
-                    <div class="d-flex gap-3 flex-wrap">
-                        <a href="portfolio.html" class="btn btn-success btn-lg px-4">View My Work</a>
-                        <a href="contact.html" class="btn btn-outline-success btn-lg px-4">Get In Touch</a>
-                    </div>
-                </div>
-                <div class="col-lg-6 text-center">
-                    <img src="personal-pics/primary_profile_unedited.jpg" alt="Profile" class="hero-profile-img">
-                </div>
+        <section class="cta" aria-labelledby="cta-title">
+            <div class="container cta-inner">
+                <div><p class="eyebrow">Let's make work a little easier</p><h2 id="cta-title">Your next chapter.<br><em>An extra pair of hands.</em></h2><p>Looking for a VA who understands operations and keeps learning?</p></div>
+                <a class="button button-light" href="contact.html">Let's start a conversation <span aria-hidden="true">↗</span></a>
             </div>
-        </div>
-    </section>
-
-    <footer class="bg-success text-white py-4">
-        <div class="container text-center">
-            <div class="mb-3">
-                <a href="https://github.com/jSalanesh" class="text-white me-3">GitHub</a>
-                <a href="https://www.linkedin.com/in/joseph-pio-sala-b44b85360/" class="text-white me-3">LinkedIn</a>
-                <a href="https://www.onlinejobs.ph/jobseekers/info/2653763" class="text-white">OnlineJobs.ph</a>
-            </div>
-            <p class="mb-0 small">&copy; 2026 Joseph Sala. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="scripts.js"></script>
+        </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-inner"><p class="footer-credit">&copy; 2026 Joseph Sala · Thoughtful support. Practical tools.</p><div class="footer-links"><a href="https://www.linkedin.com/in/joseph-pio-sala-b44b85360/">LinkedIn ↗</a><a href="https://www.onlinejobs.ph/jobseekers/info/2653763">OnlineJobs.ph ↗</a><a href="https://github.com/jSalanesh">GitHub ↗</a></div></div></footer>
 </body>
 </html>

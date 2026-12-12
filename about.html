@@ -3,139 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Joe Sala — About Me</title>
-    <link rel="shortcut icon" href="pics/logo.png" type="image/x-icon">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>About Joseph Sala — Operations Experience, Builder's Mindset</title>
+    <meta name="description" content="Meet Joseph Sala: a virtual assistant with two years of automotive operations experience, now building practical skills in Python and automation.">
+    <meta name="theme-color" content="#f7f8fa">
+    <link rel="canonical" href="https://jpsala.com/about.html">
+    <link rel="icon" href="pics/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js" defer></script>
 </head>
 <body>
-    <nav class="navbar navbar-expand-md navbar-dark bg-success fixed-top shadow-sm">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">
-                <img src="pics/logo.png" alt="Logo">
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="mainNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                </ul>
-            </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">js</span><span>Joseph Sala.</span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button>
+            <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html" aria-current="page">About</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">My work</a>
+                <a class="nav-contact" href="contact.html">Let's talk <span aria-hidden="true">↗</span></a>
+            </nav>
         </div>
-    </nav>
-
-    <section class="py-5">
+    </header>
+    <main id="main">
         <div class="container">
-            <div class="row g-5 align-items-start">
-                <div class="col-lg-4 text-center">
-                    <img src="personal-pics/primary_profile_unedited.jpg" alt="Profile" class="hero-profile-img mb-3">
-                    <h3 class="fw-bold">Joseph Sala</h3>
-                    <p class="text-secondary">Software Developer</p>
-                    <div class="d-flex justify-content-center gap-2">
-                        <a href="https://github.com/jSalanesh" class="btn btn-outline-success btn-sm">GitHub</a>
-                        <a href="https://www.linkedin.com/in/joseph-pio-sala-b44b85360/" class="btn btn-outline-success btn-sm">LinkedIn</a>
+            <section class="page-heading" aria-labelledby="page-title">
+                <p class="eyebrow">The person behind the process</p>
+                <h1 id="page-title">Practical experience.<br><em>A curious mind.</em></h1>
+                <p>I'm Joseph Sala, a virtual assistant building a new chapter at the intersection of everyday operations and useful technology.</p>
+            </section>
+            <section class="story-grid page-section" aria-labelledby="story-title">
+                <figure class="story-photo">
+                    <img src="personal-pics/primary_profile_unedited.jpg" alt="Joseph Sala, smiling in a plaid shirt" width="1280" height="720">
+                    <figcaption>Joseph Sala · Virtual assistant &amp; hands-on learner</figcaption>
+                </figure>
+                <div class="story-copy">
+                    <h2 id="story-title">I started with the day-to-day.</h2>
+                    <p>For two years, I worked as a virtual assistant for an AAMCO transmission repair shop. I ordered parts, scheduled customer appointments, called warranty companies to file and follow up on claims, and used Google Sheets to track inventory.</p>
+                    <p>That experience gave me a close-up view of how much coordination happens behind a business. A missing detail, an unanswered call, or an out-of-date record can hold up the next person. I learned to pay attention to those details.</p>
+                    <p>I'm now looking beyond the automotive industry, bringing those transferable skills into a new VA or operations role. Alongside that, I'm developing my Python and automation skills through personal projects.</p>
+                    <p>I don't believe every problem needs a complicated system. Sometimes it needs a well-kept spreadsheet, a clear follow-up, or a small tool that makes one task easier. That's the kind of work I want to do more of.</p>
+                    <a class="text-link" href="contact.html">Think we'd be a good fit? Let's talk <span aria-hidden="true">↗</span></a>
+                </div>
+            </section>
+        </div>
+        <section class="tinted-section section" aria-labelledby="skills-title">
+            <div class="container">
+                <div class="section-header"><div><p class="eyebrow">What I bring</p><h2 id="skills-title">Experience to lean on.<br><em>Skills to keep growing.</em></h2></div></div>
+                <div class="skill-grid">
+                    <div class="skill-group">
+                        <span class="small-label">Hands-on work experience</span>
+                        <h3>Business support &amp; coordination</h3>
+                        <p>Customer scheduling, supplier communication, parts ordering, warranty follow-ups, and inventory record-keeping. These are tasks I've handled in a working business—not just in a practice project.</p>
+                        <div class="tool-list"><span>Google Sheets</span><span>Appointment scheduling</span><span>Customer &amp; supplier calls</span><span>Inventory tracking</span></div>
+                    </div>
+                    <div class="skill-group">
+                        <span class="small-label">Personal projects &amp; ongoing learning</span>
+                        <h3>Code &amp; practical problem-solving</h3>
+                        <p>Building my skills in Python, desktop utilities, and web development. My projects include a Flask toolkit for VA call notes and a Python image-processing tool—practical ways to test ideas and keep learning.</p>
+                        <div class="tool-list">
+                            <span><img src="pics/python-svgrepo-com.svg" alt="" width="20" height="20" loading="lazy">Python</span>
+                            <span><img src="pics/html-5-svgrepo-com.svg" alt="" width="20" height="20" loading="lazy">HTML</span>
+                            <span><img src="pics/css-3-svgrepo-com.svg" alt="" width="20" height="20" loading="lazy">CSS</span>
+                            <span><img src="pics/javascript-svgrepo-com.svg" alt="" width="20" height="20" loading="lazy">JavaScript</span>
+                            <span><img src="pics/git-svgrepo-com.svg" alt="" width="20" height="20" loading="lazy">Git</span>
+                        </div>
                     </div>
                 </div>
-                <div class="col-lg-8">
-                    <h2 class="fw-bold mb-3">About Me</h2>
-                    <p class="lead">
-                        Hi, I'm Joseph - a passionate software developer with a love for Python. I enjoy creating practical tools that solve real-world problems, like automating tasks for cognitive behavioral therapy.
-                    </p>
-                    <p>
-                        Before diving into software development, I spent two years as a Virtual Assistant for an AAMCO Transmission repair shop. My responsibilities included ordering parts, scheduling appointments for customers, calling warranty companies to file claims on behalf of customers, and using Google Sheets to track inventory. This experience sharpened my organizational skills and taught me how technology can streamline business operations — which ultimately led me to pursue a career in software development.
-                    </p>
-                    <p>
-                        My skills include building GUI applications, web scraping, and automation. While I'm still growing my experience, I'm an eager learner who thrives on tackling new challenges and expanding my knowledge in software development. Let's connect and build something great together!
-                    </p>
-
-                    <h3 class="fw-bold mt-5 mb-4">Technologies I Work With</h3>
-                    <div class="row justify-content-center g-4">
-                        <div class="col-4 col-md-2"><img src="pics/html-5-svgrepo-com.svg" alt="HTML" class="skills-icon"></div>
-                        <div class="col-4 col-md-2"><img src="pics/css-3-svgrepo-com.svg" alt="CSS" class="skills-icon"></div>
-                        <div class="col-4 col-md-2"><img src="pics/javascript-svgrepo-com.svg" alt="JavaScript" class="skills-icon"></div>
-                        <div class="col-4 col-md-2"><img src="pics/python-svgrepo-com.svg" alt="Python" class="skills-icon"></div>
-                        <div class="col-4 col-md-2"><img src="pics/git-svgrepo-com.svg" alt="Git" class="skills-icon"></div>
-                        <div class="col-4 col-md-2"><img src="pics/sql-database-generic-svgrepo-com.svg" alt="SQL" class="skills-icon"></div>
-                    </div>
-                    <div id="carouselExampleCaptions" class="carousel slide">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
-    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
-  </div>
-  <div class="carousel-inner">
-    <div class="carousel-item active">
-      <img src="pics/html-5-svgrepo-com.svg" class="d-block w-100" alt="HTML">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>First slide label</h5>
-        <p>Some representative placeholder content for the first slide.</p>
-      </div>
-    </div>
-    <div class="carousel-item">
-      <img src="pics/css-3-svgrepo-com.svg" class="d-block w-100" alt="CSS">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>Second slide label</h5>
-        <p>Some representative placeholder content for the second slide.</p>
-      </div>
-    </div>
-    <div class="carousel-item">
-      <img src="pics/javascript-svgrepo-com.svg" class="d-block w-100" alt="JavaScript">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>Third slide label</h5>
-        <p>Some representative placeholder content for the third slide.</p>
-      </div>
-    </div>
-    <div class="carousel-item">
-      <img src="pics/git-svgrepo-com.svg" class="d-block w-100" alt="Git">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>Fourth slide label</h5>
-        <p>Some representative placeholder content for the fourth slide.</p>
-      </div>
-    </div>
-    <div class="carousel-item">
-      <img src="pics/sql-database-generic-svgrepo-com.svg" class="d-block w-100" alt="SQL">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>Fifth slide label</h5>
-        <p>Some representative placeholder content for the fifth slide.</p>
-      </div>
-    </div>
-  </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
-                </div>
             </div>
-        </div>
-    </section>
-
-    <footer class="bg-success text-white py-4">
-        <div class="container text-center">
-            <div class="mb-3">
-                <a href="https://github.com/jSalanesh" class="text-white me-3">GitHub</a>
-                <a href="https://www.linkedin.com/in/joseph-pio-sala-b44b85360/" class="text-white me-3">LinkedIn</a>
-                <a href="https://www.onlinejobs.ph/jobseekers/info/2653763" class="text-white">OnlineJobs.ph</a>
+        </section>
+        <section class="container section" aria-labelledby="approach-title">
+            <div class="section-header"><div><p class="eyebrow">My approach</p><h2 id="approach-title">Understand first.<br><em>Then make it simpler.</em></h2></div></div>
+            <div class="process-grid">
+                <article class="process-step"><span aria-hidden="true">01</span><h3>Learn the workflow</h3><p>Start with how your team actually works: the tools, the people, and the details that need attention.</p></article>
+                <article class="process-step"><span aria-hidden="true">02</span><h3>Keep the basics solid</h3><p>Prioritize clear records, follow-ups, and reliable day-to-day support before adding complexity.</p></article>
+                <article class="process-step"><span aria-hidden="true">03</span><h3>Look for a better way</h3><p>Spot repeatable tasks, discuss small improvements, and be honest about what I can build and what I still need to learn.</p></article>
             </div>
-            <p class="mb-0 small">&copy; 2026 Joseph Sala. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="scripts.js"></script>
+        </section>
+        <section class="cta" aria-labelledby="cta-title"><div class="container cta-inner"><div><p class="eyebrow">The next chapter</p><h2 id="cta-title">Good work starts with<br><em>a conversation.</em></h2><p>Tell me about your team and the support you're looking for.</p></div><a class="button button-light" href="contact.html">Let's connect <span aria-hidden="true">↗</span></a></div></section>
+    </main>
+    <footer class="site-footer"><div class="container footer-inner"><p class="footer-credit">&copy; 2026 Joseph Sala · Thoughtful support. Practical tools.</p><div class="footer-links"><a href="https://www.linkedin.com/in/joseph-pio-sala-b44b85360/">LinkedIn ↗</a><a href="https://www.onlinejobs.ph/jobseekers/info/2653763">OnlineJobs.ph ↗</a><a href="https://github.com/jSalanesh">GitHub ↗</a></div></div></footer>
 </body>
 </html>

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Work — Joseph Sala | Python Projects &amp; Practical Learning</title>
-    <meta name="description" content="Explore Joseph Sala's personal Python projects: image processing, a desktop utility, and problem-solving exercises. Real code, with an honest view of a growing skill set.">
+    <title>My Work — Joseph Sala | Automation VA &amp; Python Workflows</title>
+    <meta name="description" content="See how Joseph Sala built Preview Agent to connect Google Sheets, website preview generation, publishing, and GoHighLevel CRM updates. A featured Automation VA case study.">
     <meta name="theme-color" content="#f7f8fa">
     <link rel="canonical" href="https://jpsala.com/portfolio.html">
     <link rel="icon" href="pics/favicon.svg" type="image/svg+xml">
@@ -31,12 +31,60 @@
     <main id="main">
         <div class="container">
             <section class="page-heading" aria-labelledby="page-title">
-                <p class="eyebrow">Learning by building</p>
-                <h1 id="page-title">Small projects.<br><em>Practical curiosity.</em></h1>
-                <p>A selection of tools and exercises I've built as I develop my programming skills. Each project is another step toward making everyday work simpler.</p>
+                <p class="eyebrow">Operations experience, applied</p>
+                <h1 id="page-title">Real workflows.<br><em>Practical automation.</em></h1>
+                <p>My work brings together hands-on VA experience and Python automation. The centerpiece: a tool I built to connect business data, website previews, publishing, and CRM updates.</p>
+            </section>
+            <section class="featured-project page-section" id="preview-agent" aria-labelledby="preview-agent-title">
+                <div class="featured-project-heading">
+                    <p class="eyebrow">Featured work project / 01</p>
+                    <span class="private-badge">Private repository</span>
+                </div>
+                <div class="featured-project-intro">
+                    <div>
+                        <h2 id="preview-agent-title">Preview Agent</h2>
+                        <p class="project-lead">From business records to branded previews.<br><em>With the handoffs connected.</em></p>
+                    </div>
+                    <p>A Python application with a local dashboard that generates branded website previews, publishes them, and syncs their links to business records. Built around the repetitive steps of preparing previews for local businesses.</p>
+                </div>
+                <div class="tool-list project-stack" aria-label="Project tools"><span>Python</span><span>Google Sheets API</span><span>GoHighLevel API</span><span>Cloudflare</span><span>DeepSeek</span><span>Stitch</span></div>
+                <figure class="automation-workflow">
+                    <div class="workflow-heading"><span>PREVIEW AGENT / CONNECTED WORKFLOW</span><span>Local dashboard + CLI</span></div>
+                    <ol class="workflow-stages">
+                        <li><span class="workflow-number">01 / SOURCE</span><strong>Business data</strong><p>Read selected records from Google Sheets, with a local CSV backup.</p></li>
+                        <li><span class="workflow-number">02 / GENERATE</span><strong>Branded previews</strong><p>Create home or multi-page previews, screenshots, and validation reports.</p></li>
+                        <li><span class="workflow-number">03 / PUBLISH</span><strong>Shareable output</strong><p>Upload screenshots to GoHighLevel or host websites on Cloudflare.</p></li>
+                        <li><span class="workflow-number">04 / SYNC</span><strong>Connected records</strong><p>Write the appropriate links to matching CRM contacts and, for home screenshots, Sheets.</p></li>
+                    </ol>
+                    <figcaption>Workflow illustration based on the project documentation—not a live dashboard or client data.</figcaption>
+                </figure>
+                <div class="case-study-grid">
+                    <div><h3>The workflow challenge</h3><p>Preparing business previews involves more than generating a page: source information, brand assets, screenshots, hosted links, and CRM records all need to stay connected. Handling each step separately means repeated data entry and more opportunities for mismatched links.</p></div>
+                    <div><h3>What I built</h3><p>A dashboard and command-line workflow for selected business IDs or batches. It combines branded page generation, optional AI copy, automated layout checks, publishing, and verified link updates—while keeping generation and publishing separate.</p></div>
+                    <div><h3>Why it matters to a client</h3><p>The workflow brings repeatable preparation and record updates into one tool, rather than treating each preview as a one-off task. It is designed to reduce manual handoffs, keep links attached to the right records, and make exceptions visible for review.</p></div>
+                </div>
+                <div class="automation-skills" aria-labelledby="automation-skills-title">
+                    <h3 id="automation-skills-title">What this demonstrates as an Automation VA</h3>
+                    <dl class="automation-skill-list">
+                        <div><dt>Workflow thinking</dt><dd>I connect the whole process—from source data to the final CRM handoff—not just the most visible step.</dd></div>
+                        <div><dt>API &amp; CRM integration</dt><dd>I use Python to move information between Sheets, GoHighLevel, and publishing services.</dd></div>
+                        <div><dt>Careful data handling</dt><dd>Contact matching normalizes phone numbers, skips ambiguous matches, and reads back updates to verify them.</dd></div>
+                        <div><dt>Recoverable operations</dt><dd>Saved progress, unchanged-output checks, and deployment recovery help continue work without unnecessarily repeating completed steps.</dd></div>
+                    </dl>
+                </div>
+                <details class="project-details featured-details">
+                    <summary>A closer look at reliability &amp; human review</summary>
+                    <p>Dry runs let the operator inspect planned generation before paid generation calls. Completed previews are checkpointed; unchanged uploads and current CRM values can be skipped. Publishing journals support recovery after interruptions, while job output reports failures and skipped records.</p>
+                    <p>Automated checks cover required sections, links, sampled contrast, and desktop/mobile overflow. They do not establish factual accuracy or certify accessibility. AI-generated copy, services, hours, logos, and images still need human review; preview contact forms do not send messages.</p>
+                </details>
+                <div class="project-handoff">
+                    <p><strong>Private code. Public overview.</strong> This case study shares the documented workflow and its safeguards. Source code, credentials, and business records remain private.</p>
+                    <a class="button" href="contact.html">Discuss your workflow <span aria-hidden="true">↗</span></a>
+                </div>
             </section>
             <section class="page-section" aria-label="Selected personal projects">
-                <p class="portfolio-context">Personal tools, prototypes, and learning projects—showing the technical skills I'm building alongside my professional VA experience.</p>
+                <div class="section-header"><div><p class="eyebrow">More from my toolkit</p><h2>Smaller tools.<br><em>The same curiosity.</em></h2></div></div>
+                <p class="portfolio-context">Personal tools, prototypes, and learning projects that complement my automation work.</p>
                 <div class="work-grid portfolio-grid">
                     <article class="work-card">
                         <div class="project-visual helper-demo" role="img" aria-label="Concept illustration of Workhelper: organizing customer, parts, and warranty call notes">
@@ -93,7 +141,7 @@
                 </div>
             </div>
         </section>
-        <section class="cta" aria-labelledby="cta-title"><div class="container cta-inner"><div><p class="eyebrow">Experience meets curiosity</p><h2 id="cta-title">Need support with<br><em>a practical mindset?</em></h2><p>Let's talk about your day-to-day work and where I could help.</p></div><a class="button button-light" href="contact.html">Start a conversation <span aria-hidden="true">↗</span></a></div></section>
+        <section class="cta" aria-labelledby="cta-title"><div class="container cta-inner"><div><p class="eyebrow">Support + automation</p><h2 id="cta-title">A VA who sees the task.<br><em>And the workflow behind it.</em></h2><p>Let's talk about the repetitive steps in your day-to-day work.</p></div><a class="button button-light" href="contact.html">Start a conversation <span aria-hidden="true">↗</span></a></div></section>
     </main>
     <footer class="site-footer"><div class="container footer-inner"><p class="footer-credit">&copy; 2026 Joseph Sala · Thoughtful support. Practical tools.</p><div class="footer-links"><a href="https://www.linkedin.com/in/joseph-pio-sala-b44b85360/">LinkedIn ↗</a><a href="https://www.onlinejobs.ph/jobseekers/info/2653763">OnlineJobs.ph ↗</a><a href="https://github.com/jSalanesh">GitHub ↗</a></div></div></footer>
 </body>

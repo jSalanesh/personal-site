@@ -21,7 +21,8 @@ This site brings together my background, the services I offer, and the things I'
 - **Responsive layouts** for phones, tablets, and desktops.
 - **Accessible foundations:** semantic HTML, keyboard skip links, visible focus states, and an expandable mobile menu.
 - **Progressive enhancement:** content, navigation, and contact links remain available without JavaScript.
-- **Project showcase** with screenshots, clearly labeled illustrations, and expandable details.
+- **Featured Preview Agent case study** connecting Python automation, Google Sheets, publishing, and GoHighLevel workflows, without exposing its private repository or business data.
+- **Supporting project showcase** with screenshots, clearly labeled illustrations, and expandable details.
 - **Simple contact flow** through LinkedIn and OnlineJobs.ph, with a copyable message starter.
 - **No analytics or contact-form data collection.**
 
@@ -42,7 +43,7 @@ Then visit [localhost:8000](http://localhost:8000). No dependency installation i
 | `index.html` | Introduction, service overview, and selected projects |
 | `about.html` | Background, experience, and skills |
 | `services.html` | Support areas and how to get started |
-| `portfolio.html` | Personal projects and learning work |
+| `portfolio.html` | Featured automation case study, personal projects, and learning work |
 | `contact.html` | Contact links and message starter |
 | `styles.css` | Shared styles and responsive layouts |
 | `scripts.js` | Mobile navigation and clipboard helper |
@@ -69,7 +70,7 @@ python -m playwright install chromium
 python tests/check_site.py --browser
 ```
 
-The browser checks start their own temporary local server and cover all five pages at 320, 390, 768, 1024, and 1440 pixels. They also check the mobile menu, expandable project details, keyboard skip link, clipboard action, and JavaScript-free fallback.
+The browser checks start their own temporary local server and cover all five pages at 320, 390, 768, 1024, and 1440 pixels. They also check the mobile menu, expandable project details, featured case-study navigation and contact link, keyboard skip link, clipboard action, and JavaScript-free fallback.
 
 </details>
 

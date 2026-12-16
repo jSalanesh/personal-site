@@ -176,6 +176,52 @@ em { color: var(--accent); font-family: inherit; font-style: normal; font-weight
 .process-step p { color: var(--muted); font-size: 14px; }
 .portfolio-context { border-left: 2px solid var(--accent); padding: 0 0 0 20px; margin-bottom: 36px; font-size: 13px; color: var(--muted); max-width: 700px; }
 .portfolio-grid { row-gap: 48px; }
+.featured-project { scroll-margin-top: 24px; }
+.featured-project-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 26px; }
+.featured-project-heading .eyebrow { margin-bottom: 0; }
+.private-badge { display: inline-block; padding: 5px 10px; border: 1px solid #aebed8; color: var(--accent-dark); font: 400 10px/1.7 var(--mono); }
+.featured-project-intro { display: grid; grid-template-columns: 1.1fr 1fr; gap: 50px; align-items: end; }
+.featured-project-intro h2 { font-size: clamp(2.5rem, 4.8vw, 4rem); }
+.project-lead { font-size: 19px; line-height: 1.65; margin-top: 18px; font-weight: 650; }
+.featured-project-intro > p { color: var(--muted); font-size: 14px; }
+.project-stack { margin-block: 28px 32px; gap: 8px; }
+.project-stack span { background: var(--white); font-size: 11px; }
+.automation-workflow { margin: 0; padding: 30px; background: #101c2e; border: 1px solid #263e5c; color: #edf4ff; border-top: 3px solid #54d8c0; }
+.workflow-heading { display: flex; justify-content: space-between; gap: 16px; font: 400 10px/1.7 var(--mono); color: #65e2cd; }
+.workflow-heading span:last-child { color: #b6c7dc; }
+.workflow-stages { display: grid; grid-template-columns: repeat(4, 1fr); list-style: none; gap: 0; margin: 30px 0 24px; padding: 0; }
+.workflow-stages li { padding: 0 20px; border-left: 1px solid #354a65; min-width: 0; }
+.workflow-stages li:first-child { border-left: 0; padding-left: 0; }
+.workflow-stages li:last-child { padding-right: 0; }
+.workflow-number { display: block; color: #65e2cd; font: 400 10px/1.7 var(--mono); letter-spacing: .02em; }
+.workflow-stages strong { display: block; margin-block: 12px; font-size: 17px; line-height: 1.5; }
+.workflow-stages p { color: #b6c7dc; font-size: 12px; }
+.automation-workflow figcaption { border-top: 1px solid #354a65; padding-top: 16px; color: #b6c7dc; font-size: 10px; }
+.case-study-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-block: 36px; }
+.case-study-grid h3 { font-size: 19px; margin-bottom: 16px; }
+.case-study-grid p { font-size: 13px; color: var(--muted); }
+.automation-skills { padding: 30px; background: var(--white); border: 1px solid var(--line); }
+.automation-skills h3 { font-size: 23px; max-width: 600px; line-height: 1.35; }
+.automation-skill-list { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 40px; margin: 26px 0 0; }
+.automation-skill-list > div { border-top: 1px solid var(--line); padding-top: 16px; }
+.automation-skill-list dt { font-weight: 750; font-size: 13px; color: var(--accent-dark); }
+.automation-skill-list dd { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+.featured-project .featured-details { border-block: 1px solid var(--line); padding-block: 20px; margin-top: 28px; }
+.project-handoff { display: flex; align-items: center; justify-content: space-between; gap: 32px; margin-top: 26px; }
+.project-handoff p { font-size: 11px; color: var(--muted); max-width: 680px; }
+.project-handoff strong { color: var(--ink); }
+.project-handoff .button { flex-shrink: 0; }
+.featured-work-teaser { display: grid; grid-template-columns: 1.1fr 1fr; background: var(--white); border: 1px solid var(--line); border-top: 3px solid var(--accent); }
+.teaser-copy { padding: 36px; }
+.teaser-copy h3 { font-size: 35px; margin-block: 22px 18px; }
+.teaser-copy p { font-size: 13px; color: var(--muted); }
+.teaser-copy .text-link { margin-top: 16px; }
+.teaser-workflow { padding: 36px; background: #101c2e; color: #edf4ff; display: flex; flex-direction: column; justify-content: center; }
+.teaser-workflow ol { list-style: none; padding: 0; margin: 24px 0; }
+.teaser-workflow li { display: flex; align-items: baseline; gap: 16px; padding: 15px 0; border-bottom: 1px solid #354a65; font-size: 13px; }
+.teaser-workflow li span { font: 400 11px var(--mono); color: #65e2cd; }
+.teaser-workflow > p { font-size: 11px; color: #b6c7dc; }
+.supporting-work { margin-top: 44px; }
 .project-details { margin-top: 18px; }
 .project-details summary { color: var(--accent); font-size: 12px; width: fit-content; }
 .project-details p { font-size: 13px; color: var(--muted); margin-top: 13px; }
@@ -248,6 +294,16 @@ em { color: var(--accent); font-family: inherit; font-style: normal; font-weight
     .service-symbol { margin-bottom: 22px; }
     .service-card p { max-width: 480px; }
     .work-grid { grid-template-columns: 1fr; gap: 38px; }
+    .featured-project-heading { align-items: flex-start; flex-direction: column; }
+    .featured-project-intro, .featured-work-teaser, .case-study-grid, .automation-skill-list { grid-template-columns: 1fr; gap: 24px; }
+    .project-lead { font-size: 17px; }
+    .automation-workflow, .automation-skills, .teaser-copy, .teaser-workflow { padding: 24px; }
+    .workflow-heading { flex-direction: column; gap: 6px; }
+    .workflow-stages { grid-template-columns: 1fr; gap: 20px; }
+    .workflow-stages li, .workflow-stages li:first-child, .workflow-stages li:last-child { padding: 0 0 0 16px; border-left: 1px solid #354a65; }
+    .workflow-stages strong { margin-block: 6px; }
+    .project-handoff { flex-direction: column; align-items: flex-start; gap: 20px; }
+    .featured-work-teaser { gap: 0; }
     .project-visual { height: 270px; }
     .about-preview { gap: 32px; }
     .cta { padding-block: 45px; }

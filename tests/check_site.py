@@ -93,6 +93,18 @@ def static_checks():
                 assert attrs["aria-controls"] in document.ids, f"{name}: invalid aria-controls"
     print(f"PASS: HTML structure, local links, images, metadata, landmarks and navigation ({len(PAGES)} pages)")
 
+    portfolio = (ROOT / "portfolio.html").read_text(encoding="utf-8")
+    featured = portfolio.split('id="preview-agent"', 1)[1].split("</section>", 1)[0]
+    assert 'aria-labelledby="preview-agent-title"' in featured
+    assert "Private repository" in portfolio
+    assert 'href="contact.html"' in featured
+    assert "github.com" not in featured, "Private project must not advertise a public source link"
+    assert portfolio.index('id="preview-agent"') < portfolio.index("Selected personal projects")
+    assert "Workflow illustration" in featured, "Distinguish the diagram from a real screenshot"
+    assert any(t == "a" and a.get("href") == "portfolio.html#preview-agent"
+               for t, a in documents["index.html"].elements), "Homepage must link to the featured case study"
+    print("PASS: Featured case study, private-repository treatment and homepage handoff")
+
 
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *args):
@@ -151,6 +163,16 @@ def browser_checks():
             assert page.locator("details").first.get_attribute("open") is not None
             summary.click()
             assert page.locator("details").first.get_attribute("open") is None
+            featured = page.get_by_role("region", name="Preview Agent", exact=True)
+            expect(featured.get_by_role("heading", name="Preview Agent", exact=True)).to_be_visible()
+            expect(featured.get_by_role("link", name="Discuss your workflow")).to_have_attribute("href", "contact.html")
+            expect(featured.locator(".workflow-stages > li")).to_have_count(4)
+            print("PASS: Featured automation workflow and contact CTA")
+            page.goto(f"{base}/index.html")
+            page.get_by_role("link", name="Read the case study").click()
+            expect(page).to_have_url(f"{base}/portfolio.html#preview-agent")
+            expect(page.locator("#preview-agent-title")).to_be_visible()
+            page.goto(f"{base}/portfolio.html")
             page.keyboard.press("Control+Home")
             page.reload()
             page.keyboard.press("Tab")
@@ -165,7 +187,10 @@ def browser_checks():
             assert fallback.locator(".site-nav").is_visible()
             assert not fallback.locator("[data-copy-brief]").is_visible()
             assert fallback.locator('a[href*="linkedin.com"]').first.is_visible()
-            print("PASS: Navigation and contact links work without JavaScript")
+            fallback.goto(f"{base}/portfolio.html#preview-agent")
+            assert fallback.locator("#preview-agent-title").is_visible()
+            assert fallback.get_by_role("link", name="Discuss your workflow").is_visible()
+            print("PASS: Navigation, contact links and case study work without JavaScript")
             assert not errors, f"Browser errors: {errors}"
             browser.close()
     finally:

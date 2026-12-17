@@ -105,6 +105,14 @@ def static_checks():
                for t, a in documents["index.html"].elements), "Homepage must link to the featured case study"
     print("PASS: Featured case study, private-repository treatment and homepage handoff")
 
+    for name, document in documents.items():
+        assert any(t == "img" and a.get("src") == "pics/brand-mark.webp"
+                   for t, a in document.elements), f"{name}: missing terminal brand mark"
+    for name in ("about.html", "contact.html"):
+        assert any(t == "a" and "drive.google.com/file/" in a.get("href", "")
+                   for t, a in documents[name].elements), f"{name}: missing resume link"
+    print("PASS: Shared terminal branding and preserved resume links")
+
 
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *args):
@@ -130,16 +138,45 @@ def browser_checks():
                 for name in PAGES:
                     response = page.goto(f"{base}/{name}")
                     assert response.status == 200, name
-                    page.evaluate("document.fonts.ready")
+                    page.wait_for_function("document.fonts.status === 'loaded'", timeout=15000)
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"{name}: overflow at {width}px"
                     assert page.locator("h1").is_visible(), name
                     assert page.locator("main").is_visible(), name
+                    assert "jpsala.com" not in page.locator("body").inner_text(), f"{name}: visible domain label"
+                    assert "\u2014" not in page.locator("body").inner_text(), f"{name}: em dash in site copy"
+                    assert "\u2014" not in page.title() and "\u2013" not in page.title(), f"{name}: dash in tab title"
                     broken = page.locator("img").evaluate_all(
-                        "(images) => Promise.all(images.map(i => i.decode().then(() => null).catch(() => i.src))).then(r => r.filter(Boolean))"
+                        """(images) => {
+                            // decode() alone does not start off-screen lazy images.
+                            images.forEach(image => { image.loading = 'eager'; });
+                            return Promise.race([
+                                Promise.all(images.map(image => image.decode()
+                                    .then(() => null).catch(() => image.src)))
+                                    .then(results => results.filter(Boolean)),
+                                new Promise((_, reject) => setTimeout(
+                                    () => reject(new Error('Image decoding timed out')), 15000))
+                            ]);
+                        }"""
                     )
                     assert not broken, f"{name}: broken images {broken}"
                     active = page.locator('.site-nav a[aria-current="page"]')
                     assert active.count() == 1 and active.get_attribute("href") == name
+                    if name == "services.html":
+                        markers = page.locator(".check-list li").evaluate_all(
+                            """items => items.map(item => {
+                                const marker = getComputedStyle(item, '::before');
+                                return {
+                                    content: marker.content,
+                                    border: marker.borderRightWidth,
+                                    top: parseFloat(marker.top),
+                                    padding: parseFloat(getComputedStyle(item).paddingTop)
+                                };
+                            })"""
+                        )
+                        assert len(markers) == 12
+                        assert all(marker["content"] == '""' and marker["border"] == "2px"
+                                   and marker["top"] == marker["padding"] + 5
+                                   for marker in markers), "Service checkmarks must be drawn and aligned"
                     if width <= 760:
                         toggle = page.get_by_role("button", name="Menu")
                         assert not page.locator(".site-nav").is_visible()
@@ -169,10 +206,40 @@ def browser_checks():
             expect(featured.locator(".workflow-stages > li")).to_have_count(4)
             print("PASS: Featured automation workflow and contact CTA")
             page.goto(f"{base}/index.html")
+            tabs = page.get_by_role("tab")
+            panels = page.get_by_role("tabpanel")
+            expect(tabs).to_have_count(3)
+            expect(panels).to_have_count(1)
+            expect(page.locator("#panel-preview")).to_be_visible()
+            page.get_by_role("tab", name="workhelper.py").click()
+            expect(page.locator("#panel-helper")).to_be_visible()
+            expect(page.locator("#panel-preview")).to_be_hidden()
+            page.keyboard.press("ArrowRight")
+            expect(page.get_by_role("tab", name="images.py")).to_be_focused()
+            expect(page.locator("#panel-images")).to_be_visible()
+            page.keyboard.press("ArrowRight")
+            expect(tabs.first).to_be_focused()
+            page.keyboard.press("End")
+            expect(tabs.last).to_be_focused()
+            page.keyboard.press("Home")
+            expect(tabs.first).to_have_attribute("aria-selected", "true")
+            print("PASS: Workflow tabs, panel visibility and keyboard navigation")
+
             page.get_by_role("link", name="Read the case study").click()
             expect(page).to_have_url(f"{base}/portfolio.html#preview-agent")
             expect(page.locator("#preview-agent-title")).to_be_visible()
             page.goto(f"{base}/portfolio.html")
+            cards = page.locator("[data-project-category]:visible")
+            expect(cards).to_have_count(4)
+            for label, count in (("VA workflows", 1), ("Utilities", 2), ("Learning", 1), ("All builds", 4)):
+                button = page.get_by_role("button", name=label, exact=True)
+                button.click()
+                expect(button).to_have_attribute("aria-pressed", "true")
+                expect(cards).to_have_count(count)
+                expect(page.get_by_role("status")).to_contain_text(str(count))
+                expect(page.locator("#preview-agent")).to_be_visible()
+            print("PASS: Personal-project filters and counts; featured case study stays available")
+
             page.keyboard.press("Control+Home")
             page.reload()
             page.keyboard.press("Tab")
@@ -190,7 +257,12 @@ def browser_checks():
             fallback.goto(f"{base}/portfolio.html#preview-agent")
             assert fallback.locator("#preview-agent-title").is_visible()
             assert fallback.get_by_role("link", name="Discuss your workflow").is_visible()
-            print("PASS: Navigation, contact links and case study work without JavaScript")
+            assert not fallback.locator(".project-toolbar").is_visible()
+            assert fallback.locator("[data-project-category]:visible").count() == 4
+            fallback.goto(f"{base}/index.html")
+            assert not fallback.locator(".workflow-tabs").is_visible()
+            assert fallback.locator(".terminal-panel:visible").count() == 3
+            print("PASS: Navigation, contact, workflows and projects work without JavaScript")
             assert not errors, f"Browser errors: {errors}"
             browser.close()
     finally:

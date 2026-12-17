@@ -40,6 +40,54 @@ document.addEventListener('DOMContentLoaded', function () {
         window.matchMedia('(min-width: 761px)').addEventListener('change', closeMenu);
     }
 
+    const workflowTabs = Array.from(document.querySelectorAll('[data-workflow-tab]'));
+    if (workflowTabs.length) {
+        function selectWorkflow(tab, moveFocus) {
+            workflowTabs.forEach(function (item) {
+                const selected = item === tab;
+                item.setAttribute('aria-selected', String(selected));
+                item.tabIndex = selected ? 0 : -1;
+                document.getElementById(item.getAttribute('aria-controls')).hidden = !selected;
+            });
+            if (moveFocus) tab.focus();
+        }
+
+        workflowTabs.forEach(function (tab, index) {
+            tab.addEventListener('click', function () { selectWorkflow(tab, false); });
+            tab.addEventListener('keydown', function (event) {
+                let next;
+                if (event.key === 'ArrowRight') next = (index + 1) % workflowTabs.length;
+                if (event.key === 'ArrowLeft') next = (index - 1 + workflowTabs.length) % workflowTabs.length;
+                if (event.key === 'Home') next = 0;
+                if (event.key === 'End') next = workflowTabs.length - 1;
+                if (next !== undefined) {
+                    event.preventDefault();
+                    selectWorkflow(workflowTabs[next], true);
+                }
+            });
+        });
+        selectWorkflow(workflowTabs[0], false);
+    }
+
+    const filterButtons = document.querySelectorAll('[data-project-filter]');
+    const projectCards = document.querySelectorAll('[data-project-category]');
+    const projectCount = document.querySelector('.project-count');
+    filterButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            const filter = button.dataset.projectFilter;
+            let count = 0;
+            filterButtons.forEach(function (item) {
+                item.setAttribute('aria-pressed', String(item === button));
+            });
+            projectCards.forEach(function (card) {
+                const matches = filter === 'all' || card.dataset.projectCategory === filter;
+                card.hidden = !matches;
+                if (matches) count += 1;
+            });
+            if (projectCount) projectCount.textContent = count + (count === 1 ? ' personal project' : ' personal projects');
+        });
+    });
+
     const copyButton = document.querySelector('[data-copy-brief]');
     const copyStatus = document.querySelector('.copy-status');
 

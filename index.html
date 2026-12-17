@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Joseph Sala — Virtual Assistant &amp; Practical Automation</title>
+    <title>Joseph Sala | Virtual Assistant &amp; Practical Automation</title>
     <meta name="description" content="Virtual assistant with two years of operations experience and hands-on Python automation work. Explore Preview Agent: connected Google Sheets, publishing, and GoHighLevel workflows.">
-    <meta name="theme-color" content="#f7f8fa">
-    <meta property="og:title" content="Joseph Sala — Virtual Assistant &amp; Practical Automation">
+    <meta name="theme-color" content="#fef9ec">
+    <meta property="og:title" content="Joseph Sala | Virtual Assistant &amp; Practical Automation">
     <meta property="og:description" content="Hands-on operations experience. A practical approach to automation. Let's make your day-to-day work run a little smoother.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://jpsala.com/">
@@ -22,13 +22,13 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <div class="container header-inner">
-            <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">js</span><span>Joseph Sala.</span></a>
+            <a class="brand" href="index.html"><img class="brand-mark" src="pics/brand-mark.webp" alt="" width="40" height="40"><span class="brand-name">Joseph <span>Sala</span></span></a>
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button>
             <nav class="site-nav" id="main-nav" aria-label="Main navigation">
                 <a href="index.html" aria-current="page">Home</a>
                 <a href="about.html">About</a>
                 <a href="services.html">Services</a>
-                <a href="portfolio.html">My work</a>
+                <a href="portfolio.html">Selected work</a>
                 <a class="nav-contact" href="contact.html">Let's talk <span aria-hidden="true">↗</span></a>
             </nav>
         </div>
@@ -36,32 +36,51 @@
     <main id="main">
         <section class="container hero" aria-labelledby="hero-title">
             <div class="hero-copy">
-                <p class="eyebrow">Virtual assistant · Practical automation</p>
-                <h1 id="hero-title">Less busywork.<br><em>More room to grow.</em></h1>
-                <p class="hero-description">Hi, I'm Joseph. I combine <strong>two years of hands-on VA experience</strong> with Python automation to keep work organized and connect repetitive steps—from spreadsheets to CRM updates.</p>
+                <p class="availability"><span class="status-dot" aria-hidden="true"></span> Open to VA &amp; operations opportunities</p>
+                <h1 id="hero-title">Practical support that keeps your team moving.</h1>
+                <p class="hero-description">Hi, I'm Joseph. I combine <strong>two years of hands-on VA experience</strong> with Python automation to keep work organized and connect repetitive steps, from spreadsheets to CRM updates.</p>
                 <div class="button-row">
-                    <a class="button" href="contact.html">Let's work together <span aria-hidden="true">↗</span></a>
-                    <a class="text-link" href="portfolio.html#preview-agent">See my automation work <span aria-hidden="true">→</span></a>
+                    <a class="button" href="contact.html"><span class="terminal-prompt" aria-hidden="true">J&gt;</span> Let's work together</a>
+                    <a class="button button-secondary" href="portfolio.html#preview-agent">See automation work <span aria-hidden="true">↗</span></a>
                 </div>
-                <p class="hero-note"><span class="status-dot" aria-hidden="true"></span> Let's discuss your next VA or operations role.</p>
+                <dl class="hero-facts">
+                    <div><dt>Hands-on VA experience</dt><dd>2 years</dd></div>
+                    <div><dt>Operations foundation</dt><dd>People &amp; process</dd></div>
+                    <div><dt>Practical automation</dt><dd>Python &amp; APIs</dd></div>
+                </dl>
             </div>
-            <figure class="portrait-wrap">
-                <div class="portrait-topline" aria-hidden="true"><span>JOSEPH SALA / VIRTUAL ASSISTANT</span><span>01 — PROFILE</span></div>
-                <img class="portrait" src="personal-pics/primary_profile_unedited.jpg" alt="Joseph Sala, smiling in a plaid shirt" width="1280" height="720" fetchpriority="high">
-                <div class="experience-note"><strong>2</strong><span>years in virtual<br>assistance &amp; operations</span></div>
-                <figcaption class="portrait-caption"><div><strong>Joseph Sala</strong><small>Your next extra pair of hands.</small></div><span aria-hidden="true">↗</span></figcaption>
-            </figure>
+            <div class="workflow-terminal" aria-label="Project workflow walkthroughs">
+                <div class="terminal-bar"><span><span class="terminal-prompt" aria-hidden="true">J&gt;</span> project-workflows</span><span class="terminal-label">project notes</span></div>
+                <div class="workflow-tabs" role="tablist" aria-label="Explore project workflows">
+                    <button id="tab-preview" type="button" role="tab" aria-selected="true" aria-controls="panel-preview" data-workflow-tab>preview-agent.py</button>
+                    <button id="tab-helper" type="button" role="tab" aria-selected="false" aria-controls="panel-helper" tabindex="-1" data-workflow-tab>workhelper.py</button>
+                    <button id="tab-images" type="button" role="tab" aria-selected="false" aria-controls="panel-images" tabindex="-1" data-workflow-tab>images.py</button>
+                </div>
+                <div class="terminal-panel" id="panel-preview" role="tabpanel" aria-labelledby="tab-preview" tabindex="0">
+                    <p class="terminal-key">INPUT</p><p class="terminal-input">Selected business records from Google Sheets</p>
+                    <p class="terminal-key">PIPELINE</p>
+                    <ol class="terminal-steps"><li>Generate &amp; validate branded previews</li><li>Publish websites or screenshots</li><li>Sync links to matching CRM records</li></ol>
+                    <div class="terminal-result"><span>Connected handoffs</span><a href="portfolio.html#preview-agent">Explore Preview Agent <span aria-hidden="true">↗</span></a></div>
+                </div>
+                <div class="terminal-panel" id="panel-helper" role="tabpanel" aria-labelledby="tab-helper" tabindex="0">
+                    <p class="terminal-key">INPUT</p><p class="terminal-input">Customer calls, parts inquiries &amp; warranty details</p>
+                    <p class="terminal-key">PIPELINE</p>
+                    <ol class="terminal-steps"><li>Capture the details in a Flask form</li><li>Organize customer and job information</li><li>Turn inputs into structured call notes</li></ol>
+                    <div class="terminal-result"><span>Personal prototype</span><a href="portfolio.html#workhelper">Explore Workhelper <span aria-hidden="true">↗</span></a></div>
+                </div>
+                <div class="terminal-panel" id="panel-images" role="tabpanel" aria-labelledby="tab-images" tabindex="0">
+                    <p class="terminal-key">INPUT</p><p class="terminal-input">An image file &amp; a set of transformations</p>
+                    <p class="terminal-key">PIPELINE</p>
+                    <ol class="terminal-steps"><li>Read the source image with Python</li><li>Adjust brightness, contrast, or blur</li><li>Save the transformed image as output</li></ol>
+                    <div class="terminal-result"><span>Personal project</span><a href="portfolio.html#photo-manipulator">Explore the image tool <span aria-hidden="true">↗</span></a></div>
+                </div>
+                <p class="terminal-disclaimer">Workflow walkthroughs, not live executions.</p>
+            </div>
         </section>
 
-        <div class="container proof-strip" aria-label="Experience and skills">
-            <div class="proof-item"><span aria-hidden="true">↗</span> Real-world operations experience</div>
-            <div class="proof-item"><span aria-hidden="true">▦</span> Organized, detail-focused support</div>
-            <div class="proof-item"><span aria-hidden="true">⌘</span> Python, Sheets &amp; CRM workflows</div>
-        </div>
-
-        <section class="container section" aria-labelledby="services-title">
+        <section class="container section" id="services" aria-labelledby="services-title">
             <div class="section-header">
-                <div><p class="eyebrow">How I can help</p><h2 id="services-title">Support for the work<br>behind <em>your work.</em></h2></div>
+                <div><p class="eyebrow">How I can help</p><h2 id="services-title">What I take off your plate</h2><p class="section-intro">Reliable day-to-day support, organized information, and practical tools for the repetitive steps.</p></div>
                 <a class="text-link" href="services.html">Explore services <span aria-hidden="true">↗</span></a>
             </div>
             <div class="services-grid">
@@ -89,7 +108,7 @@
         <section class="tinted-section section" aria-labelledby="work-title">
             <div class="container">
                 <div class="section-header">
-                    <div><p class="eyebrow">Featured automation work</p><h2 id="work-title">Not just a task.<br><em>A connected workflow.</em></h2></div>
+                    <div><p class="eyebrow">Selected work</p><h2 id="work-title">Real projects. Connected workflows.</h2><p class="section-intro">A work project and personal builds that put practical problem-solving into practice.</p></div>
                     <a class="text-link" href="portfolio.html">See the portfolio <span aria-hidden="true">↗</span></a>
                 </div>
                 <article class="featured-work-teaser" aria-labelledby="featured-work-title">
@@ -129,11 +148,19 @@
             </div>
         </section>
 
+        <section class="container section" id="engagement" aria-labelledby="engagement-title">
+            <div class="section-header"><div><p class="eyebrow">Ways to work together</p><h2 id="engagement-title">Start with the support you need</h2><p class="section-intro">An ongoing role or a focused improvement. We'll agree on the responsibilities and scope together.</p></div></div>
+            <div class="engagement-grid">
+                <article class="engagement-card"><span class="card-kicker">Ongoing / VA &amp; operations</span><h3>An extra pair of hands</h3><p>Support with appointments, customer and supplier communication, record-keeping, and the follow-ups that keep work moving.</p><a class="text-link" href="contact.html">Discuss a role <span aria-hidden="true">→</span></a></article>
+                <article class="engagement-card"><span class="card-kicker">Focused / Clearly scoped project</span><h3>A simpler way to work</h3><p>Have a repetitive process in mind? Let's explore a small Python tool or connected workflow, with clear expectations and human review.</p><a class="text-link" href="contact.html">Talk through a workflow <span aria-hidden="true">→</span></a></article>
+            </div>
+        </section>
+
         <section class="container section about-preview" aria-labelledby="about-title">
             <div>
                 <p class="eyebrow">A little about me</p>
                 <h2 id="about-title">An operations background.<br><em>A builder's mindset.</em></h2>
-                <p class="section-intro">I spent two years supporting an automotive repair shop—ordering parts, scheduling customers, following up on warranty claims, and tracking inventory. Now I'm bringing that practical experience into my next chapter, alongside building Python tools that connect repetitive steps.</p>
+                <p class="section-intro">I spent two years supporting an automotive repair shop, where I ordered parts, scheduled customers, followed up on warranty claims, and tracked inventory. Now I'm bringing that practical experience into my next chapter, alongside building Python tools that connect repetitive steps.</p>
                 <a class="text-link" href="about.html">More about my journey <span aria-hidden="true">↗</span></a>
             </div>
             <div class="experience-card">

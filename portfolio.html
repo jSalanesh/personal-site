@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Work — Joseph Sala | Automation VA &amp; Python Workflows</title>
+    <title>My Work | Joseph Sala | Automation VA &amp; Python Workflows</title>
     <meta name="description" content="See how Joseph Sala built Preview Agent to connect Google Sheets, website preview generation, publishing, and GoHighLevel CRM updates. A featured Automation VA case study.">
-    <meta name="theme-color" content="#f7f8fa">
+    <meta name="theme-color" content="#fef9ec">
     <link rel="canonical" href="https://jpsala.com/portfolio.html">
     <link rel="icon" href="pics/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,13 +17,13 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
         <div class="container header-inner">
-            <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">js</span><span>Joseph Sala.</span></a>
+            <a class="brand" href="index.html"><img class="brand-mark" src="pics/brand-mark.webp" alt="" width="40" height="40"><span class="brand-name">Joseph <span>Sala</span></span></a>
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button>
             <nav class="site-nav" id="main-nav" aria-label="Main navigation">
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
                 <a href="services.html">Services</a>
-                <a href="portfolio.html" aria-current="page">My work</a>
+                <a href="portfolio.html" aria-current="page">Selected work</a>
                 <a class="nav-contact" href="contact.html">Let's talk <span aria-hidden="true">↗</span></a>
             </nav>
         </div>
@@ -31,8 +31,8 @@
     <main id="main">
         <div class="container">
             <section class="page-heading" aria-labelledby="page-title">
-                <p class="eyebrow">Operations experience, applied</p>
-                <h1 id="page-title">Real workflows.<br><em>Practical automation.</em></h1>
+                <p class="eyebrow">portfolio-archive</p>
+                <h1 id="page-title">Selected builds &amp;<br>practical automation.</h1>
                 <p>My work brings together hands-on VA experience and Python automation. The centerpiece: a tool I built to connect business data, website previews, publishing, and CRM updates.</p>
             </section>
             <section class="featured-project page-section" id="preview-agent" aria-labelledby="preview-agent-title">
@@ -56,17 +56,17 @@
                         <li><span class="workflow-number">03 / PUBLISH</span><strong>Shareable output</strong><p>Upload screenshots to GoHighLevel or host websites on Cloudflare.</p></li>
                         <li><span class="workflow-number">04 / SYNC</span><strong>Connected records</strong><p>Write the appropriate links to matching CRM contacts and, for home screenshots, Sheets.</p></li>
                     </ol>
-                    <figcaption>Workflow illustration based on the project documentation—not a live dashboard or client data.</figcaption>
+                    <figcaption>Workflow illustration based on the project documentation. This is not a live dashboard or client data.</figcaption>
                 </figure>
                 <div class="case-study-grid">
                     <div><h3>The workflow challenge</h3><p>Preparing business previews involves more than generating a page: source information, brand assets, screenshots, hosted links, and CRM records all need to stay connected. Handling each step separately means repeated data entry and more opportunities for mismatched links.</p></div>
-                    <div><h3>What I built</h3><p>A dashboard and command-line workflow for selected business IDs or batches. It combines branded page generation, optional AI copy, automated layout checks, publishing, and verified link updates—while keeping generation and publishing separate.</p></div>
+                    <div><h3>What I built</h3><p>A dashboard and command-line workflow for selected business IDs or batches. It combines branded page generation, optional AI copy, automated layout checks, publishing, and verified link updates, while keeping generation and publishing separate.</p></div>
                     <div><h3>Why it matters to a client</h3><p>The workflow brings repeatable preparation and record updates into one tool, rather than treating each preview as a one-off task. It is designed to reduce manual handoffs, keep links attached to the right records, and make exceptions visible for review.</p></div>
                 </div>
                 <div class="automation-skills" aria-labelledby="automation-skills-title">
                     <h3 id="automation-skills-title">What this demonstrates as an Automation VA</h3>
                     <dl class="automation-skill-list">
-                        <div><dt>Workflow thinking</dt><dd>I connect the whole process—from source data to the final CRM handoff—not just the most visible step.</dd></div>
+                        <div><dt>Workflow thinking</dt><dd>I connect the whole process, from source data to the final CRM handoff, not just the most visible step.</dd></div>
                         <div><dt>API &amp; CRM integration</dt><dd>I use Python to move information between Sheets, GoHighLevel, and publishing services.</dd></div>
                         <div><dt>Careful data handling</dt><dd>Contact matching normalizes phone numbers, skips ambiguous matches, and reads back updates to verify them.</dd></div>
                         <div><dt>Recoverable operations</dt><dd>Saved progress, unchanged-output checks, and deployment recovery help continue work without unnecessarily repeating completed steps.</dd></div>
@@ -85,8 +85,17 @@
             <section class="page-section" aria-label="Selected personal projects">
                 <div class="section-header"><div><p class="eyebrow">More from my toolkit</p><h2>Smaller tools.<br><em>The same curiosity.</em></h2></div></div>
                 <p class="portfolio-context">Personal tools, prototypes, and learning projects that complement my automation work.</p>
+                <div class="project-toolbar">
+                    <div class="project-filters" role="group" aria-label="Filter personal projects">
+                        <button type="button" data-project-filter="all" aria-pressed="true">All builds</button>
+                        <button type="button" data-project-filter="workflows" aria-pressed="false">VA workflows</button>
+                        <button type="button" data-project-filter="tools" aria-pressed="false">Utilities</button>
+                        <button type="button" data-project-filter="learning" aria-pressed="false">Learning</button>
+                    </div>
+                    <p class="project-count" role="status" aria-live="polite">4 personal projects</p>
+                </div>
                 <div class="work-grid portfolio-grid">
-                    <article class="work-card">
+                    <article class="work-card" id="workhelper" data-project-category="workflows">
                         <div class="project-visual helper-demo" role="img" aria-label="Concept illustration of Workhelper: organizing customer, parts, and warranty call notes">
                             <span class="visual-label">Project illustration</span>
                             <div class="helper-sheet" aria-hidden="true"><span>WORKHELPER / VA TOOLKIT</span><strong>A little more organized.</strong><div class="helper-fields"><span>Customer</span><span>Parts</span><span>Warranty</span></div><div class="helper-rule"></div><small>Call details → Structured notes</small></div>
@@ -97,7 +106,7 @@
                         <details class="project-details"><summary>What this project explores</summary><p>Taking form inputs and combining them into structured notes, with a phonetic helper for communicating identifiers over the phone. This is a personal prototype, not a hosted service or production-ready product.</p></details>
                         <a class="text-link" href="https://github.com/jSalanesh/workhelper">Explore the repository <span aria-hidden="true">↗</span></a>
                     </article>
-                    <article class="work-card">
+                    <article class="work-card" id="photo-manipulator" data-project-category="tools">
                         <div class="project-visual image-visual"><span class="visual-label">Project screenshot</span><img src="proj-pics/photo_manipulator.png" alt="Photo Manipulator project with a transformed landscape image and Python files" width="1152" height="939"></div>
                         <div class="work-meta"><span>Python · Image processing</span><span>Personal project</span></div>
                         <h2>Photo Manipulator</h2>
@@ -105,7 +114,7 @@
                         <details class="project-details"><summary>What this project explores</summary><p>Representing image edits as code instead of making each change manually. The project is practice in working with image data and separating input, transformation, and output.</p></details>
                         <a class="text-link" href="https://github.com/jSalanesh/photo_manipulator">Explore the repository <span aria-hidden="true">↗</span></a>
                     </article>
-                    <article class="work-card">
+                    <article class="work-card" data-project-category="tools">
                         <div class="project-visual mouse-demo" role="img" aria-label="Illustration of a mouse with its left button highlighted and a hold-to-toggle switch">
                             <span class="visual-label">Project illustration</span>
                             <div class="mouse-illustration" aria-hidden="true"><div class="mouse-left"></div></div>
@@ -117,7 +126,7 @@
                         <details class="project-details"><summary>What this project explores</summary><p>Turning a repeated physical action into a simple program-controlled state. It's an example of my interest in small utilities rather than adding complexity for its own sake.</p></details>
                         <a class="text-link" href="https://github.com/jSalanesh/left-click-saver">Explore the repository <span aria-hidden="true">↗</span></a>
                     </article>
-                    <article class="work-card">
+                    <article class="work-card" data-project-category="learning">
                         <div class="project-visual"><span class="visual-label">Project screenshot</span><img src="proj-pics/sudoku.png" alt="Python Sudoku Solver code and a solved puzzle in the terminal" loading="lazy"></div>
                         <div class="work-meta"><span>Python · Problem-solving</span><span>Learning project</span></div>
                         <h2>Sudoku Solver</h2>

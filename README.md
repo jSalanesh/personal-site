@@ -19,7 +19,7 @@ This site brings together my background, the services I offer, and the things I'
 ### Highlights
 
 - **Responsive layouts** for phones, tablets, and desktops.
-- **Stitch-inspired visual identity:** warm cream surfaces, charcoal and orange terminal accents, and the supplied `J>` logo mark.
+- **Portrait-led visual identity:** near-black backgrounds, forest-green surfaces, soft white text, and mint-green accents. A green SVG version of the `J>` mark matches the theme; the original orange logo asset is preserved. Bricolage Grotesque headings pair with DM Sans body text.
 - **Accessible foundations:** semantic HTML, keyboard skip links, visible focus states, and an expandable mobile menu.
 - **Progressive enhancement:** content, navigation, and contact links remain available without JavaScript.
 - **Featured Preview Agent case study** connecting Python automation, Google Sheets, publishing, and GoHighLevel workflows, without exposing its private repository or business data.
@@ -42,7 +42,7 @@ Then visit [localhost:8000](http://localhost:8000). No dependency installation i
 
 | File / directory | Purpose |
 | --- | --- |
-| `index.html` | Introduction, service overview, and selected projects |
+| `index.html` | Portrait-led introduction, service overview, project walkthroughs, and ways to work together |
 | `about.html` | Background, experience, and skills |
 | `services.html` | Support areas and how to get started |
 | `portfolio.html` | Featured automation case study, personal projects, and learning work |

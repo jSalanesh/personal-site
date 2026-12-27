@@ -64,6 +64,8 @@ def static_checks():
             assert sum(t == tag for t, _ in document.elements) == 1, f"{name}: expected one {tag}"
         assert any(t == "meta" and a.get("name") == "description" and a.get("content")
                    for t, a in document.elements), f"{name}: missing description"
+        assert any(t == "meta" and a.get("name") == "theme-color" and a.get("content") == "#080c09"
+                   for t, a in document.elements), f"{name}: inconsistent dark theme metadata"
         active = [a for _, a in document.elements if a.get("aria-current") == "page"]
         assert len(active) == 1 and active[0]["href"] == name, f"{name}: active navigation"
         level = 0
@@ -106,7 +108,7 @@ def static_checks():
     print("PASS: Featured case study, private-repository treatment and homepage handoff")
 
     for name, document in documents.items():
-        assert any(t == "img" and a.get("src") == "pics/brand-mark.webp"
+        assert any(t == "img" and a.get("src") == "pics/favicon.svg"
                    for t, a in document.elements), f"{name}: missing terminal brand mark"
     for name in ("about.html", "contact.html"):
         assert any(t == "a" and "drive.google.com/file/" in a.get("href", "")
@@ -139,6 +141,8 @@ def browser_checks():
                     response = page.goto(f"{base}/{name}")
                     assert response.status == 200, name
                     page.wait_for_function("document.fonts.status === 'loaded'", timeout=15000)
+                    assert page.evaluate("getComputedStyle(document.documentElement).colorScheme") == "dark", f"{name}: missing dark color scheme"
+                    assert page.evaluate("getComputedStyle(document.body).backgroundColor") == "rgb(8, 12, 9)", f"{name}: missing black background"
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"{name}: overflow at {width}px"
                     assert page.locator("h1").is_visible(), name
                     assert page.locator("main").is_visible(), name
@@ -211,11 +215,11 @@ def browser_checks():
             expect(tabs).to_have_count(3)
             expect(panels).to_have_count(1)
             expect(page.locator("#panel-preview")).to_be_visible()
-            page.get_by_role("tab", name="workhelper.py").click()
+            page.get_by_role("tab", name="Workhelper", exact=True).click()
             expect(page.locator("#panel-helper")).to_be_visible()
             expect(page.locator("#panel-preview")).to_be_hidden()
             page.keyboard.press("ArrowRight")
-            expect(page.get_by_role("tab", name="images.py")).to_be_focused()
+            expect(page.get_by_role("tab", name="Image tools", exact=True)).to_be_focused()
             expect(page.locator("#panel-images")).to_be_visible()
             page.keyboard.press("ArrowRight")
             expect(tabs.first).to_be_focused()
